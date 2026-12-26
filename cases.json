@@ -817,5 +817,31 @@
     }
    }
   }
+ ],
+ "tx": [
+  {
+   "body": {
+    "tx_hash": "0x5c504ed432cb51138bcf09aa5e8a410dd4a1e204ef84bfed1be16dfba1b22060",
+    "chain": "ethereum"
+   },
+   "expect": {
+    "status": "confirmed",
+    "block_number": 46147,
+    "value_wei": "31337",
+    "from": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
+    "to": "0x5df9b87991262f6ba471f09758cde1c0fc1de734"
+   }
+  },
+  {
+   "body": {
+    "tx_hash": "0xfd1d16f41af8fa623da2cd596b102b0a7d668fc19723b3e3fef3fe89b3d8fd20",
+    "chain": "ethereum"
+   },
+   "expect": {
+    "status": "reverted",
+    "block_number": 21000000,
+    "value_eth": 0.058
+   }
+  }
  ]
 }

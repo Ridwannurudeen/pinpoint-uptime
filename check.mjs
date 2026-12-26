@@ -18,7 +18,7 @@ const ask = (service, { body, expect }) => timed(async () => {
   const res = await fetch(`${BASE}/${service}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(60000) })
   if (!res.ok) return { result: 'no_reply', note: `HTTP ${res.status}` }
   const reply = await res.json()
-  if (reply.status !== 'answered') return { result: 'no_answer', note: reply.status }
+  if (!(expect.status ? ['confirmed', 'reverted', 'pending', 'not_found'] : ['answered']).includes(reply.status)) return { result: 'no_answer', note: reply.status }
   const wrong = Object.keys(expect).find(k => !near(reply[k], expect[k]))
   return wrong ? { result: 'wrong', note: `${wrong}: expected ${JSON.stringify(expect[wrong])}, got ${JSON.stringify(reply[wrong] ?? null)}` } : { result: 'right' }
 })

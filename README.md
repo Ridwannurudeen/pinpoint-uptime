@@ -1,6 +1,6 @@
 # Pinpoint uptime
 
-Every 15 minutes, GitHub's servers ask each of thirteen live services one question with a known answer. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other seven went live on 26 December 2026 and are not registered there yet. They were added later, price last, and so have fewer checks.
+Every 15 minutes, GitHub's servers ask each of fourteen live services one question with a known answer. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other eight went live on 26 December 2026 and are not registered there yet. They were added later, price and tx last, and so have fewer checks.
 
 **[Results so far](SUMMARY.md)** · [every check](results.csv) · [run history](../../actions)
 
@@ -28,6 +28,7 @@ Nothing is retried. GitHub's own schedule has not started yet. Until it does, we
 - **fx:** currencies tied to the US dollar, right within 0.5% of the official rate.
 - **convert:** currencies with a fixed euro rate.
 - **price:** the service has no past prices, so no exact price can be asked for. One question checks that MATIC is recognised under its new name, POL. The other checks that USDC, which is tied to the US dollar, is within 2% of $1. If USDC loses that tie, the question has to be replaced.
+- **tx:** two Ethereum transactions, one from 2015 that succeeded and one from 2024 that is in a block but failed. Their results, read from public nodes, cannot change.
 - **invoice, regression:** arithmetic or a plain comparison of what the question itself contains.
 
 These are easy questions. They show that the services are up and correct on known cases, not how they do on hard ones.
