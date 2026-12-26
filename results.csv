@@ -1,0 +1,7 @@
+time_utc,service,case,result,ms,control,control_ms,note
+2026-12-26T12:37:52.993Z,onchain,1,right,2077,ok,173,
+2026-12-26T12:37:52.993Z,cve,18,right,363,ok,124,
+2026-12-26T12:37:52.993Z,hashprice,18,right,2347,ok,123,
+2026-12-26T12:37:52.993Z,sanctions,2,right,1345,ok,122,
+2026-12-26T12:37:52.993Z,invoice,2,right,3027,ok,122,
+2026-12-26T12:37:52.993Z,regression,2,right,2495,ok,120,
