@@ -794,5 +794,28 @@
     "rate": 1.95583
    }
   }
+ ],
+ "price": [
+  {
+   "body": {
+    "symbol": "MATIC"
+   },
+   "expect": {
+    "symbol": "POL",
+    "name": "Polygon"
+   }
+  },
+  {
+   "body": {
+    "symbol": "USDC"
+   },
+   "expect": {
+    "symbol": "USDC",
+    "price_usd": {
+     "value": 1,
+     "within": 0.02
+    }
+   }
+  }
  ]
 }
