@@ -1,0 +1,661 @@
+{
+ "onchain": [
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 15000000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "3204.212282633000527547"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 16500000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "6629.505550850891635328"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 18250000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "934.035763378769010849"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 19750000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "605.372288812297746638"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 21250000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "714.677914334196914753"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 24250000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "33.111612880018143614"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 25500000,
+    "chain": "ethereum"
+   },
+   "expect": {
+    "balance": "6.669114962512595915"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 45000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "108.755938226757359777"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 52000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "399.471316121870617917"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 65000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "462.655668024195560182"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 70000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "476.260697473198004832"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 80000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "490.930614556041835074"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 90000000,
+    "chain": "polygon"
+   },
+   "expect": {
+    "balance": "587.194161272376408074"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 150000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "1.123397425909786554"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 220000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "0.830660960717642935"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 260000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "0.002075100001000002"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 350000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "0.05529052501996226"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 420000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "0.059933881558145194"
+   }
+  },
+  {
+   "body": {
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "block": 500000000,
+    "chain": "arbitrum"
+   },
+   "expect": {
+    "balance": "0.159131005283635461"
+   }
+  }
+ ],
+ "cve": [
+  {
+   "body": {
+    "cve_id": "CVE-2019-0708"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2021-34527"
+   },
+   "expect": {
+    "cvss_score": 8.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2022-22965"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2023-34362"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2023-44487"
+   },
+   "expect": {
+    "cvss_score": 7.5
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2024-21762"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2024-6387"
+   },
+   "expect": {
+    "cvss_score": 8.1
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2021-26855"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2020-0601"
+   },
+   "expect": {
+    "cvss_score": 8.1
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2018-13379"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2022-30190"
+   },
+   "expect": {
+    "cvss_score": 7.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2023-23397"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2024-4577"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2019-19781"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2021-3156"
+   },
+   "expect": {
+    "cvss_score": 7.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2022-0847"
+   },
+   "expect": {
+    "cvss_score": 7.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2023-22515"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2024-1709"
+   },
+   "expect": {
+    "cvss_score": 10.0
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2025-53770"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2017-5638"
+   },
+   "expect": {
+    "cvss_score": 9.8
+   }
+  }
+ ],
+ "hashprice": [
+  {
+   "body": {
+    "block_height": 701234
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 684181.564929
+   }
+  },
+  {
+   "body": {
+    "block_height": 723456
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 476445.227414
+   }
+  },
+  {
+   "body": {
+    "block_height": 745678
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 444671.848028
+   }
+  },
+  {
+   "body": {
+    "block_height": 767890
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 370122.745251
+   }
+  },
+  {
+   "body": {
+    "block_height": 789012
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 342263.870185
+   }
+  },
+  {
+   "body": {
+    "block_height": 811111
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 220114.549635
+   }
+  },
+  {
+   "body": {
+    "block_height": 822222
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 262728.548181
+   }
+  },
+  {
+   "body": {
+    "block_height": 833333
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 167454.728301
+   }
+  },
+  {
+   "body": {
+    "block_height": 844444
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 77818.052596
+   }
+  },
+  {
+   "body": {
+    "block_height": 855555
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 71096.7857304
+   }
+  },
+  {
+   "body": {
+    "block_height": 866666
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 68293.9170943
+   }
+  },
+  {
+   "body": {
+    "block_height": 877777
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 57690.6802608
+   }
+  },
+  {
+   "body": {
+    "block_height": 888888
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 58638.316787
+   }
+  },
+  {
+   "body": {
+    "block_height": 899999
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 49580.0556504
+   }
+  },
+  {
+   "body": {
+    "block_height": 911111
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 48682.3837695
+   }
+  },
+  {
+   "body": {
+    "block_height": 922222
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 41124.5697937
+   }
+  },
+  {
+   "body": {
+    "block_height": 933333
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 43047.0856911
+   }
+  },
+  {
+   "body": {
+    "block_height": 944444
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 45273.0402953
+   }
+  },
+  {
+   "body": {
+    "block_height": 956789
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 47241.4298515
+   }
+  },
+  {
+   "body": {
+    "block_height": 970001
+   },
+   "expect": {
+    "hashprice_sats_per_ph_day": 47702.1058384
+   }
+  }
+ ],
+ "sanctions": [
+  {
+   "body": {
+    "name": "0x2f389cE8bD8ff92De3402FFCe4691d17fC4f6535"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "0x098B716B8Aaf21512996dC57EB0615e2383E2f96"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "Bank Melli Iran"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "MAHAN AIR"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "Banco Nacional de Cuba"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "IMO 9615092"
+   },
+   "expect": {
+    "verdict": "match"
+   }
+  },
+  {
+   "body": {
+    "name": "0x8589427373D6D84E98730D7795D8f6f8731FDA16"
+   },
+   "expect": {
+    "verdict": "no_match"
+   }
+  },
+  {
+   "body": {
+    "name": "A.P. Moller - Maersk A/S"
+   },
+   "expect": {
+    "verdict": "no_match"
+   }
+  }
+ ],
+ "invoice": [
+  {
+   "body": {
+    "query": "Does this invoice match the order? Invoice INV-301: 10 Bolt M8 at 2.50 = 25.00; 4 Hinge at 6.00 = 24.00; subtotal 49.00; tax 10% 4.90; total 53.90. Purchase order PO-77: 10 Bolt M8 at 2.50; 4 Hinge at 5.50."
+   },
+   "expect": {
+    "reconciled": false
+   }
+  },
+  {
+   "body": {
+    "query": "Does this invoice match the order? Invoice INV-302: 12 Valve A at 8.00 = 96.00; 5 Seal B at 3.00 = 15.00; total 111.00. Purchase order PO-78: 12 Valve A at 8.00; 5 Seal B at 3.00."
+   },
+   "expect": {
+    "reconciled": true
+   }
+  },
+  {
+   "body": {
+    "query": "Check invoice INV-303 against purchase order PO-79. Invoice: 20 Filter K2 at 4.00 = 80.00; total 80.00. Purchase order: 15 Filter K2 at 4.00."
+   },
+   "expect": {
+    "reconciled": false
+   }
+  },
+  {
+   "body": {
+    "query": "Check invoice INV-304 against purchase order PO-80. Invoice: 3 Pump P1 at 150.00 = 450.00; total 450.00. Purchase order: 3 Pump P1 at 150.00."
+   },
+   "expect": {
+    "reconciled": true
+   }
+  }
+ ],
+ "regression": [
+  {
+   "body": {
+    "query": "Compare the two runs. Baseline: test_login passed, test_cart passed, test_export failed. Current: test_login passed, test_cart failed, test_export failed. Did anything regress?"
+   },
+   "expect": {
+    "regression_found": true,
+    "failing_tests": [
+     "test_cart"
+    ]
+   }
+  },
+  {
+   "body": {
+    "query": "Compare the two runs. Baseline: test_parse passed, test_save passed. Current: test_parse passed, test_save passed. Did anything regress?"
+   },
+   "expect": {
+    "regression_found": false,
+    "failing_tests": []
+   }
+  },
+  {
+   "body": {
+    "query": "Baseline run: test_a passed, test_b failed, test_c passed. Current run: test_a passed, test_b passed, test_c passed. Is there a regression?"
+   },
+   "expect": {
+    "regression_found": false,
+    "failing_tests": []
+   }
+  },
+  {
+   "body": {
+    "query": "Baseline run: test_open passed, test_read passed, test_close passed. Current run: test_open failed, test_read passed, test_close failed. Is there a regression?"
+   },
+   "expect": {
+    "regression_found": true,
+    "failing_tests": [
+     "test_close",
+     "test_open"
+    ]
+   }
+  }
+ ]
+}
