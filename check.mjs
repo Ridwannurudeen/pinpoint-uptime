@@ -4,7 +4,8 @@ import fs from 'node:fs'
 
 const BASE = 'https://miners.gudman.xyz', CONTROL = 'https://www.gstatic.com/generate_204', SLOT_MS = 15 * 60000
 const cases = JSON.parse(fs.readFileSync('cases.json', 'utf8')), now = new Date(), slot = Math.floor(now / SLOT_MS)
-const near = (a, b) => typeof b === 'number' ? typeof a === 'number' && Math.abs(a - b) <= 1e-6 * Math.abs(b) : Array.isArray(b) ? Array.isArray(a) && JSON.stringify([...a].sort()) === JSON.stringify(b) : a === b
+const close = (a, b, within) => typeof a === 'number' && Math.abs(a - b) <= within * Math.abs(b)
+const near = (a, b) => typeof b === 'number' ? close(a, b, 1e-6) : b?.within ? close(a, b.value, b.within) : Array.isArray(b) ? Array.isArray(a) && JSON.stringify([...a].sort()) === JSON.stringify(b) : a === b
 
 async function timed(run) {
   const start = performance.now()

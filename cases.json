@@ -333,7 +333,7 @@
     "cve_id": "CVE-2024-1709"
    },
    "expect": {
-    "cvss_score": 10.0
+    "cvss_score": 10
    }
   },
   {
@@ -655,6 +655,143 @@
      "test_close",
      "test_open"
     ]
+   }
+  }
+ ],
+ "dns": [
+  {
+   "body": {
+    "name": "dns.google",
+    "record_type": "A"
+   },
+   "expect": {
+    "has_record": true,
+    "records": [
+     "8.8.4.4",
+     "8.8.8.8"
+    ]
+   }
+  },
+  {
+   "body": {
+    "name": "one.one.one.one",
+    "record_type": "A"
+   },
+   "expect": {
+    "has_record": true,
+    "records": [
+     "1.0.0.1",
+     "1.1.1.1"
+    ]
+   }
+  },
+  {
+   "body": {
+    "name": "no-such-name.invalid",
+    "record_type": "A"
+   },
+   "expect": {
+    "has_record": false,
+    "dns_status": "NXDOMAIN"
+   }
+  }
+ ],
+ "email": [
+  {
+   "body": {
+    "domain": "example.com",
+    "record_type": "TXT"
+   },
+   "expect": {
+    "lookup_ok": true,
+    "spf": "v=spf1 -all",
+    "dmarc_policy": "reject"
+   }
+  }
+ ],
+ "triage": [
+  {
+   "body": {
+    "cve_id": "CVE-2021-44228"
+   },
+   "expect": {
+    "cvss_base_score": 10,
+    "priority": 1
+   }
+  },
+  {
+   "body": {
+    "cve_id": "CVE-2014-0160"
+   },
+   "expect": {
+    "cvss_base_score": 7.5,
+    "priority": 1
+   }
+  }
+ ],
+ "cert": [
+  {
+   "body": {
+    "host": "example.com"
+   },
+   "expect": {
+    "certificate_valid": true,
+    "reason": "ok"
+   }
+  },
+  {
+   "body": {
+    "host": "expired.badssl.com"
+   },
+   "expect": {
+    "certificate_valid": false,
+    "reason": "expired"
+   }
+  }
+ ],
+ "fx": [
+  {
+   "body": {
+    "currency": "AED"
+   },
+   "expect": {
+    "rate": {
+     "value": 3.6725,
+     "within": 0.005
+    }
+   }
+  },
+  {
+   "body": {
+    "currency": "SAR"
+   },
+   "expect": {
+    "rate": {
+     "value": 3.75,
+     "within": 0.005
+    }
+   }
+  }
+ ],
+ "convert": [
+  {
+   "body": {
+    "from_currency": "EUR",
+    "to_currency": "XOF",
+    "amount": 100
+   },
+   "expect": {
+    "rate": 655.957
+   }
+  },
+  {
+   "body": {
+    "from_currency": "EUR",
+    "to_currency": "BAM",
+    "amount": 100
+   },
+   "expect": {
+    "rate": 1.95583
    }
   }
  ]

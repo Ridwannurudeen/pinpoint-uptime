@@ -1,6 +1,6 @@
 # Pinpoint uptime
 
-Every 15 minutes, GitHub's servers ask each of six live services one question with a known answer. The services are Miners on the Telegraph testnet, at `https://miners.gudman.xyz`.
+Every 15 minutes, GitHub's servers ask each of twelve live services one question with a known answer. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other six went live on 26 December 2026, are not registered there yet, and so have fewer checks.
 
 **[Results so far](SUMMARY.md)** · [every check](results.csv) · [run history](../../actions)
 
@@ -22,6 +22,11 @@ Nothing is retried. GitHub sometimes delays or skips a scheduled run, and the su
 - **cve:** scores in the US National Vulnerability Database.
 - **hashprice:** worked out from each Bitcoin block's own reward, fees and difficulty.
 - **sanctions:** the OFAC lists as of December 2026. If a listing changes, that question has to be replaced.
+- **dns, email:** records that their owners rarely change. If one does, that question has to be replaced.
+- **triage:** scores in the US National Vulnerability Database and entries in CISA's list of exploited vulnerabilities.
+- **cert:** `example.com`, and a public test host whose certificate expired in 2015. If that host is down, it counts against us.
+- **fx:** currencies tied to the US dollar, right within 0.5% of the official rate.
+- **convert:** currencies with a fixed euro rate.
 - **invoice, regression:** arithmetic or a plain comparison of what the question itself contains.
 
 These are easy questions. They show that the services are up and correct on known cases, not how they do on hard ones.
