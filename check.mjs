@@ -45,7 +45,7 @@ const lines = Object.keys(cases).map(s => {
 })
 fs.writeFileSync('SUMMARY.md', `# Measured since ${times[0].slice(0, 16).replace('T', ' ')} UTC
 
-Last check: ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC. Checks ran in ${ran} of ${due} quarter-hours. The missing ones are runs that GitHub delayed or skipped: we have no measurement for them.
+Last check: ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC. Checks ran in ${ran} of ${due} quarter-hours. The others had no run, so we have no measurement for them.
 
 | Service | Checks | Right | Share right | Wrong | No answer | No reply | Not counted | Median time | 95th percentile |
 |---|---|---|---|---|---|---|---|---|---|

@@ -12,7 +12,7 @@ Every 15 minutes, GitHub's servers ask each of twelve live services one question
 - **No reply:** an error or nothing within 60 seconds.
 - **Not counted:** no reply, but a control request to another site failed at the same moment, so the fault may lie with the network.
 
-Nothing is retried. GitHub sometimes delays or skips a scheduled run, and the summary says how many quarter-hours have no check.
+Nothing is retried. GitHub's own schedule has not started yet. Until it does, we start each run ourselves, so some gaps are ours. The summary says how many quarter-hours have no check.
 
 ## Where the answers come from
 
