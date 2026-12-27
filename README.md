@@ -1,6 +1,6 @@
 # Pinpoint uptime
 
-GitHub's servers ask each of fourteen live services one question with a known answer. The aim is every 15 minutes; in practice there are gaps. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other eight went live on 26 December 2026 and are not registered there yet. They were added later, price and tx last, and so have fewer checks.
+GitHub's servers ask each of fourteen live services one question with a known answer. The aim is every 15 minutes; in practice there are gaps. The services run at `https://miners.gudman.xyz`. All are Miners on the Telegraph testnet. Onchain, cve, hashprice, sanctions, invoice and regression were registered on 24 December 2026. The other eight went live on 26 December and were registered on 27 December. They were added to this check later, price and tx last, and so have fewer checks.
 
 **[Results so far](SUMMARY.md)** · [every check](results.csv) · [run history](../../actions)
 
