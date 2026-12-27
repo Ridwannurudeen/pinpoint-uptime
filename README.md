@@ -1,6 +1,6 @@
 # Pinpoint uptime
 
-Every 15 minutes, GitHub's servers ask each of fourteen live services one question with a known answer. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other eight went live on 26 December 2026 and are not registered there yet. They were added later, price and tx last, and so have fewer checks.
+GitHub's servers ask each of fourteen live services one question with a known answer. The aim is every 15 minutes; in practice there are gaps. The services run at `https://miners.gudman.xyz`. Six are Miners on the Telegraph testnet: onchain, cve, hashprice, sanctions, invoice and regression. The other eight went live on 26 December 2026 and are not registered there yet. They were added later, price and tx last, and so have fewer checks.
 
 **[Results so far](SUMMARY.md)** · [every check](results.csv) · [run history](../../actions)
 
@@ -12,7 +12,7 @@ Every 15 minutes, GitHub's servers ask each of fourteen live services one questi
 - **No reply:** an error or nothing within 60 seconds.
 - **Not counted:** no reply, but a control request to another site failed at the same moment, so the fault may lie with the network.
 
-Nothing is retried. GitHub's own schedule has not started yet. Until it does, we start each run ourselves, so some gaps are ours. The summary says how many quarter-hours have no check.
+Nothing is retried. GitHub's own schedule began on 26 December 2026 at 18:56 UTC, but it skips most of its runs, sometimes for hours. We start extra runs from our own computer when it does, so there are gaps whenever that computer is off. The summary says how many quarter-hours have no check.
 
 ## Where the answers come from
 
