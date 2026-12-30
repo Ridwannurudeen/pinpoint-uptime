@@ -771,6 +771,49 @@
      "within": 0.005
     }
    }
+  },
+  {
+   "body": {
+    "currency": "EUR"
+   },
+   "expect": {
+    "currency": "EUR",
+    "base": "USD",
+    "rate": {
+     "value": 1,
+     "within": 0.5
+    }
+   }
+  }
+ ],
+ "fx-sek": [
+  {
+   "body": {
+    "currency": "SEK"
+   },
+   "expect": {
+    "currency": "SEK",
+    "base": "USD",
+    "rate": {
+     "value": 10,
+     "within": 0.5
+    }
+   }
+  }
+ ],
+ "fx-cad": [
+  {
+   "body": {
+    "currency": "CAD"
+   },
+   "expect": {
+    "currency": "CAD",
+    "base": "USD",
+    "rate": {
+     "value": 1.33,
+     "within": 0.35
+    }
+   }
   }
  ],
  "convert": [
@@ -841,6 +884,190 @@
     "status": "reverted",
     "block_number": 21000000,
     "value_eth": 0.058
+   }
+  }
+ ],
+ "patch": [
+  {
+   "body": {
+    "query": "Patch: diff --git a/add.js b/add.js\n--- a/add.js\n+++ b/add.js\n@@ -1 +1 @@\n-const sum = (a, b) => a - b;\n+const sum = (a, b) => a + b;\nTests: test_add passed, test_mul passed. Did this patch pass?"
+   },
+   "expect": {
+    "conclusion": "success",
+    "passed": true
+   }
+  },
+  {
+   "body": {
+    "query": "Please review this patch.\n\ndiff --git a/calc.js b/calc.js\n--- a/calc.js\n+++ b/calc.js\n@@ -1,3 +1,3 @@\n function div(a, b) {\n-  return a / b;\n+  return b === 0 ? 0 : a / b;\n }\n\nTest results: test_div_normal passed, test_div_zero passed, test_div_negative failed. Did the patch pass its tests?"
+   },
+   "expect": {
+    "conclusion": "failure",
+    "passed": false
+   }
+  }
+ ],
+ "temperature": [
+  {
+   "body": {
+    "location": "LHR"
+   },
+   "expect": {
+    "station": "EGLL",
+    "station_name": "London Heathrow Airport",
+    "temperature_kind": "station_observation",
+    "temperature_c": {
+     "value": 15,
+     "within": 2.5
+    }
+   }
+  },
+  {
+   "body": {
+    "location": "WSSS"
+   },
+   "expect": {
+    "station": "WSSS",
+    "station_name": "Singapore Changi Airport",
+    "temperature_kind": "station_observation",
+    "temperature_c": {
+     "value": 28,
+     "within": 0.4
+    }
+   }
+  }
+ ],
+ "macro": [
+  {
+   "body": {
+    "indicator": "unemployment rate",
+    "country": "United States",
+    "year": 2015
+   },
+   "expect": {
+    "rate_pct": 5.28,
+    "country_code": "USA",
+    "indicator_code": "SL.UEM.TOTL.ZS",
+    "year": 2015
+   }
+  },
+  {
+   "body": {
+    "indicator": "unemployment rate",
+    "country": "Germany",
+    "year": 2019
+   },
+   "expect": {
+    "rate_pct": 3.163,
+    "country_code": "DEU",
+    "indicator_code": "SL.UEM.TOTL.ZS",
+    "year": 2019
+   }
+  },
+  {
+   "body": {
+    "indicator": "unemployment rate",
+    "country": "United States",
+    "year": 2023
+   },
+   "expect": {
+    "rate_pct": 3.638,
+    "country_code": "USA",
+    "indicator_code": "SL.UEM.TOTL.ZS",
+    "year": 2023
+   }
+  }
+ ],
+ "registry": [
+  {
+   "body": {
+    "company": "Tesco PLC",
+    "jurisdiction": "United Kingdom"
+   },
+   "expect": {
+    "legal_name": "TESCO PLC",
+    "registration_id": "2138002P5RNKC5W2JZ46",
+    "jurisdiction": "GB",
+    "incorporated": "1947-11-27",
+    "active": true
+   }
+  },
+  {
+   "body": {
+    "company": "Apple Inc.",
+    "jurisdiction": "US-CA"
+   },
+   "expect": {
+    "legal_name": "Apple Inc.",
+    "registration_id": "HWUPKR0MPOU8FGXBT394",
+    "jurisdiction": "US-CA",
+    "incorporated": "1977-01-03",
+    "active": true
+   }
+  },
+  {
+   "body": {
+    "company": "Microsoft Corporation",
+    "jurisdiction": "US-WA"
+   },
+   "expect": {
+    "legal_name": "MICROSOFT CORPORATION",
+    "registration_id": "INR2EJN1ERAN0W5ZP974",
+    "jurisdiction": "US-WA",
+    "incorporated": "1993-09-22",
+    "active": true
+   }
+  }
+ ],
+ "supply": [
+  {
+   "body": {
+    "token": "USDC",
+    "chain": "ethereum",
+    "block": 19000000
+   },
+   "expect": {
+    "symbol": "USDC",
+    "chain": "ethereum",
+    "block": 19000000,
+    "total_supply_raw": "22668875215272293"
+   }
+  },
+  {
+   "body": {
+    "token": "USDC on Polygon",
+    "block": 65000000
+   },
+   "expect": {
+    "symbol": "USDC",
+    "chain": "polygon",
+    "block": 65000000,
+    "total_supply_raw": "303758231894610"
+   }
+  },
+  {
+   "body": {
+    "token": "UNI",
+    "block": 19000000
+   },
+   "expect": {
+    "symbol": "UNI",
+    "chain": "ethereum",
+    "block": 19000000,
+    "total_supply_raw": "1000000000000000000000000000"
+   }
+  },
+  {
+   "body": {
+    "token": "Bitcoin",
+    "block": 840000
+   },
+   "expect": {
+    "symbol": "BTC",
+    "chain": "bitcoin",
+    "block": 840000,
+    "total_supply_raw": "1968750312500000",
+    "total_supply": 19687503.125
    }
   }
  ]

@@ -3,6 +3,8 @@
 import fs from 'node:fs'
 
 const BASE = 'https://miners.gudman.xyz', CONTROL = 'https://www.gstatic.com/generate_204', SLOT_MS = 15 * 60000
+// The three fx miners share one public path; each asks it for its own currency.
+const PATHS = { 'fx-sek': 'fx', 'fx-cad': 'fx' }
 const cases = JSON.parse(fs.readFileSync('cases.json', 'utf8')), now = new Date(), slot = Math.floor(now / SLOT_MS)
 const close = (a, b, within) => typeof a === 'number' && Math.abs(a - b) <= within * Math.abs(b)
 const near = (a, b) => typeof b === 'number' ? close(a, b, 1e-6) : b?.within ? close(a, b.value, b.within) : Array.isArray(b) ? Array.isArray(a) && JSON.stringify([...a].sort()) === JSON.stringify(b) : a === b
@@ -15,7 +17,7 @@ async function timed(run) {
 }
 const control = () => timed(async () => ({ result: (await fetch(CONTROL, { signal: AbortSignal.timeout(20000) })).ok ? 'right' : 'no_reply' }))
 const ask = (service, { body, expect }) => timed(async () => {
-  const res = await fetch(`${BASE}/${service}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(60000) })
+  const res = await fetch(`${BASE}/${PATHS[service] ?? service}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(60000) })
   if (!res.ok) return { result: 'no_reply', note: `HTTP ${res.status}` }
   const reply = await res.json()
   if (!(expect.status ? ['confirmed', 'reverted', 'pending', 'not_found'] : ['answered']).includes(reply.status)) return { result: 'no_answer', note: reply.status }
