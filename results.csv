@@ -7347,3 +7347,24 @@ time_utc,service,case,result,ms,control,control_ms,note
 2027-01-02T11:00:23.093Z,macro,2,right,1654,ok,75,
 2027-01-02T11:00:23.093Z,registry,2,right,2454,ok,78,
 2027-01-02T11:00:23.093Z,supply,0,right,5287,ok,75,
+2027-01-02T11:15:12.409Z,onchain,3,right,1321,ok,204,
+2027-01-02T11:15:12.409Z,cve,5,wrong,27916,ok,157,cvss_score: expected 9.8  got 9.6
+2027-01-02T11:15:12.409Z,hashprice,5,right,1843,ok,184,
+2027-01-02T11:15:12.409Z,sanctions,5,right,499,ok,155,
+2027-01-02T11:15:12.409Z,invoice,1,no_answer,2043,ok,154,cannot_determine
+2027-01-02T11:15:12.409Z,regression,1,no_answer,2366,ok,152,cannot_determine
+2027-01-02T11:15:12.409Z,dns,0,right,651,ok,178,
+2027-01-02T11:15:12.409Z,email,0,right,737,ok,172,
+2027-01-02T11:15:12.409Z,triage,1,right,733,ok,172,
+2027-01-02T11:15:12.409Z,cert,1,right,2663,ok,172,
+2027-01-02T11:15:12.409Z,fx,0,right,570,ok,145,
+2027-01-02T11:15:12.409Z,fx-sek,0,right,835,ok,168,
+2027-01-02T11:15:12.409Z,fx-cad,0,right,961,ok,168,
+2027-01-02T11:15:12.409Z,convert,1,right,920,ok,170,
+2027-01-02T11:15:12.409Z,price,1,right,1146,ok,168,
+2027-01-02T11:15:12.409Z,tx,1,right,1940,ok,167,
+2027-01-02T11:15:12.409Z,patch,1,no_answer,1892,ok,165,cannot_determine
+2027-01-02T11:15:12.409Z,temperature,1,right,1036,ok,168,
+2027-01-02T11:15:12.409Z,macro,0,right,954,ok,165,
+2027-01-02T11:15:12.409Z,registry,0,right,1829,ok,163,
+2027-01-02T11:15:12.409Z,supply,1,right,8523,ok,163,
